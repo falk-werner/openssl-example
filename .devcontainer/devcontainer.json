@@ -1,15 +1,10 @@
 {
+    "name": "openssl-example",
     "build": {
         "dockerfile": "Dockerfile",
-        "context": ".."
+        "context": "."
     },
-    "remoteUser": "user",
-    "mounts": [{
-        "source": "${localEnv:HOME}/.ssh",
-        "target": "/home/user/.ssh",
-        "type": "bind"
-    }],
-    
+    "remoteUser": "ubuntu",
     "customizations": {
         "vscode": {
             "extensions": [
